@@ -114,7 +114,7 @@ function App() {
             </li>
             <li>
               <a href="#services" className="block py-2 px-2 font-medium hover:text-gray-300">
-                Testmonials
+                Testimonials
               </a>
             </li>
             <li>
@@ -152,7 +152,7 @@ function App() {
 
     </p>
     <a
-      href="#services"
+      href="#testmonials"
       className="bg-green-800 text-lime-50 px-6 py-3 rounded-lg hover:bg-green-500 transition duration-300 inline-block"
     >
       See Our News
@@ -274,7 +274,7 @@ line; yet, compounded by numerous needs to reach full potential and live fulfill
       {/* Services Section */}
       <section id="services" className="bg-white py-16 px-4 pt-5">
         <div className="max-w-6xl mx-auto text-center">
-          <h3 className="text-2xl font-bold mb-6">Our Testmonials</h3>
+          <h3 className="text-2xl font-bold mb-6">Our Testimonials</h3>
           <Swiper
   modules={[Autoplay]}
   autoplay={{ delay: 2000, disableOnInteraction: false }}
